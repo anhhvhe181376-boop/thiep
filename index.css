@@ -1,0 +1,28 @@
+.parent{
+    position: relative;
+}
+
+.above-fold{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+.flower{
+  position: fixed;
+  top:-50px;
+  font-size:24px;
+  animation: fall linear forwards;
+}
+
+@keyframes fall{
+  to{
+    transform: translateY(110vh);
+  }
+}
+body{
+  background-image: url("https://images.unsplash.com/photo-1520637836862-4d197d17c38a");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}

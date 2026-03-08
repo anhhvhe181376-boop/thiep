@@ -1,0 +1,9 @@
+#canvas{
+background-size:100% 100%;
+background-position:center;
+background-repeat:no-repeat;
+transition:background-image 1.2s ease-in-out;
+}
+#canvas{
+transition:opacity 0.8s;
+}
